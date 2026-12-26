@@ -1,0 +1,38 @@
+{
+  "name": "my-agent",
+  "private": true,
+  "type": "module",
+  "curb": {
+    "requiredRuntimeSecrets": [
+      "KUGELAUDIO_API_KEY"
+    ]
+  },
+  "scripts": {
+    "dev": "curb dev",
+    "check": "curb check",
+    "start": "curb start",
+    "server": "curb server",
+    "upgrade": "curb upgrade"
+  },
+  "allowScripts": {
+    "@livekit/blingfire": false,
+    "@livekit/local-inference": false,
+    "esbuild": false,
+    "fsevents": false,
+    "onnxruntime-node": false
+  },
+  "dependencies": {
+    "curb": "npm:curb.js@1.43.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "typescript": "^6.0.3"
+  },
+  "overrides": {
+    "@livekit/agents-plugin-silero": {
+      "onnxruntime-node": "1.31.1"
+    }
+  }
+}
