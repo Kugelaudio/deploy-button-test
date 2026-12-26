@@ -1,5 +1,7 @@
 # my-agent
 
+[![Deploy to elbic](https://www.elbic.com/app-assets/deploy-button.svg)](https://www.elbic.com/deploy?repo=Kugelaudio/deploy-button-test)
+
 A voice agent built with **curb.js**: React renders the agent's prompt, knowledge and
 tools instead of HTML. It starts as **Juno**, a demo personal assistant, so you can try
 the framework before you change anything.
@@ -84,3 +86,4 @@ never uploaded; `secrets push` sends its values and prints only their names. Det
 Claude Code. `.mcp.json` connects Claude Code to your KugelAudio account (sign in from
 `/mcp`) and to the KugelAudio docs. The full guide is in
 `node_modules/curb/docs/agent-guide/`.
+
